@@ -6,7 +6,7 @@
 
 In a worked example, rotating (3, 4, 0) through +90° about Z gives (−4, 3, 0). A transpose error would preserve length but reverse the direction.
 
-[Technical study, portfolio pages 23–24](study.pdf) · [Numerical discrepancies](error.csv)
+[Portfolio pages 40–42](https://javidgaffar.com/Javid-Gaffar-Engineering-Portfolio.pdf#page=40) · [Standalone study](study.pdf) · [Numerical discrepancies](error.csv)
 
 ![Matrix products | CBLAS verification](assets/technical/blas.png)
 
