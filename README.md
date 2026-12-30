@@ -1,4 +1,8 @@
-# Matrix products | CBLAS verification
+# Checking simulation calculations
+
+<!-- navigation -->
+[Interactive case study](https://javidgaffar.com/#blas) · [Full portfolio PDF](https://javidgaffar.com/Javid-Gaffar-Engineering-Portfolio.pdf) · [All eight projects](https://github.com/javidgaffar)
+<!-- /navigation -->
 
 In a worked example, rotating (3, 4, 0) through +90° about Z gives (−4, 3, 0). A transpose error would preserve length but reverse the direction.
 
